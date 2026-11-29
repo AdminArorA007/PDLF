@@ -2,7 +2,10 @@
 
 A lightweight, open-source, self-hosted dead-link crawler built in PHP and SQLite. Drop it onto your local machine and crawl your live website from your own browser—no SaaS subscriptions, no monthly URL caps, no setup wizards, and no login screens.
 
-![PDLF Dashboard](screenshots/g1.jpg)
+![PDLF Dashboard](screenshots/ss1.jpg)
+![PDLF Dashboard](screenshots/ss3.jpg)
+![PDLF Dashboard](screenshots/ss4.jpg)
+![PDLF Dashboard](screenshots/ss5.jpg)
 
 ## Why PDLF Runs on `localhost` Only
 
@@ -15,7 +18,9 @@ Most website owners run their sites behind **Cloudflare** or a web application f
 * **Zero Setup & No Login Wall:** Because only your own computer can reach `localhost`, PDLF opens straight to the dashboard while keeping an invisible session CSRF token active in the background against cross-tab attacks.
 * **Clean Residential Crawling:** Outgoing requests originate from your normal home/office internet connection, passing Cloudflare and WAF checks smoothly without forcing you to edit DNS records or write custom WAF rules.
 
-![PDLF Scan Report](screenshots/g2.jpg)
+![PDLF Dashboard](screenshots/ss6.jpg)
+![PDLF Dashboard](screenshots/ss7.jpg)
+![PDLF Dashboard](screenshots/ss8.jpg)
 
 ---
 
